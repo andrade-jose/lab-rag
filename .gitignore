@@ -1,0 +1,5 @@
+echo "chroma_db/
+docs/
+__pycache__/
+*.pyc
+.env" > .gitignore
